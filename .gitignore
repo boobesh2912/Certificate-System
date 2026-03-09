@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+certificates/*.pdf
+certificates/*_qr.png
+.env
